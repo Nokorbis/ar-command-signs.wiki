@@ -3,6 +3,12 @@ The main command of the plugin is **commandsign**.
 It has two aliases : **arcs** (for **AR** **C**ommand **S**ign) or **cmdsign**.
 
 ## Subcommands
+> `<command>` is not a command, this is a placeholder for the command and aliases above here (_commandsign_, _cmdsign_, arcs).
+An element between square brackets (**[]**) is facultative
+* `/<command> info`
+* `/<command> create`
+* `/<command> edit [ID]`
+
 
 # Other permissions
 * **commandsign.costs.bypass**  
