@@ -26,11 +26,15 @@ The ID parameter can be used if you don't want to click on a Command Block and y
 
 ### `/<command> help `
 
-* `/<command> list [PAGE]`
-* `/<command> near <RADIUS>`
-* `/<command> teleport <ID>`
-* `/<command> purge`
-* `/<command> version`
+### `/<command> list [PAGE]`
+
+### `/<command> near <RADIUS>`
+
+### `/<command> teleport <ID>`
+
+### `/<command> purge`
+
+### `/<command> version`
 
 # Other permissions
 * **commandsign.costs.bypass**  
