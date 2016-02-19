@@ -50,6 +50,9 @@ When the configuration is copied, you can right-click on the Valid block to past
 ### `/<command> purge`
 
 ### `/<command> version`
+* _Aliases : v_  
+* requires the permission : **commandsign.admin.version**  
+* Shows information about the plugin.
 
 # Other permissions
 * **commandsign.costs.bypass**  
