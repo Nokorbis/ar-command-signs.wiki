@@ -19,6 +19,9 @@ The ID parameter can be used if you don't want to click on a Command Block and y
 * It opens an edition menu (See the dedicated page) where you need to right-click to select a valid block that will become a Command Block.  
 
 ### `/<command> edit [ID]`
+* _No alias_   
+* requires the permission : **commandsign.admin.edit**  
+* Right-click on a Command Block to open its edition menu. If you specify an ID you do not have to right-click on a block to open the edition menu.
 
 ### `/<command> delete [ID]`
 
