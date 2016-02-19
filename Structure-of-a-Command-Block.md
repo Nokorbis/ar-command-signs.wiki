@@ -49,6 +49,6 @@ You may want to make commands runned as OP or server. This is also possible the 
 To do this : 
 * Replace the prefixed **/** by **^** to run as OP.  
 Example : _^kill %player%_  (this will be resulted by a suicide...)
-* Replace the prexied **/** by # to run as the server.
+* Replace the prexied **/** by **#** to run as the server.  
 Example : _#op %player%_
 
