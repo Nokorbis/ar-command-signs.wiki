@@ -4,10 +4,19 @@ It has two aliases : **arcs** (for **AR** **C**ommand **S**ign) or **cmdsign**.
 
 ## Subcommands
 > `<command>` is not a command, this is a placeholder for the command and aliases above here (_commandsign_, _cmdsign_, arcs).
-An element between square brackets (**[]**) is facultative
+An element between square brackets (**[ ]**) is facultative  
+An element between Lesser than and greather than signs (**< >**) are mandatory
 * `/<command> info`
 * `/<command> create`
 * `/<command> edit [ID]`
+* `/<command> delete [ID]`
+* `/<command> copy [ID]`
+* `/<command> help `
+* `/<command> list [PAGE]`
+* `/<command> near <RADIUS>`
+* `/<command> teleport <ID>`
+* `/<command> purge`
+
 
 
 # Other permissions
