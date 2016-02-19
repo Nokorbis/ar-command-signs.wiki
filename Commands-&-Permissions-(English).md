@@ -2,7 +2,7 @@
 The main command of the plugin is **commandsign**.  
 It has two aliases : **arcs** (for **AR** **C**ommand **S**ign) or **cmdsign**.
 
-## Subcommands
+## Sub commands
 > `<command>` is not a command, this is a placeholder for the command and aliases above here (_commandsign_, _cmdsign_, arcs). So for instance, `/<command> create` means that you may enter in chat : **`/arcs create`**.  
 An element between square brackets (**[ ]**) is facultative  
 An element between Lesser than and greather than signs (**< >**) is mandatory
@@ -42,8 +42,16 @@ When the configuration is copied, you can right-click on the Valid block to past
 * List all the commands that are available to you. If you specify a command, it only shows you information about the entered command.
 
 ### `/<command> list [PAGE]`
+* _Aliases : l_  
+* requires the permission : **commandsign.admin.list**  
+* List the Command Blocks in the given page. If no page is specified, it shows the first page.  
+Information are shown in the following format : LOCATION --- NAME --- ID
 
 ### `/<command> near <RADIUS>`
+* _No alias_  
+* requires the permission : **commandsign.admin.near**  
+* Show a brief piece of information about Command Block that are within the given radius.  
+Information are shown in the following format : NAME[ID] at LOCATION
 
 ### `/<command> teleport <ID>`
 
