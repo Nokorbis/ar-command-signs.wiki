@@ -24,6 +24,11 @@ The ID parameter can be used if you don't want to click on a Command Block and y
 * Right-click on a Command Block to open its edition menu. If you specify an ID you do not have to right-click on a block to open the edition menu.
 
 ### `/<command> delete [ID]`
+* _Aliases : remove, del or rm_  
+* requires the permission : **commandsign.admin.delete**  
+* Sending this command makes you enter in a delete mode. Click on a Command Block to select and once more to confirm the removal of the CommandBlock.  
+If you specify an ID, you either right-click on the matching block or sending the same command again to confirm the removal.  
+When the removal is done, you leave the delete mode.
 
 ### `/<command> copy [ID]`
 
