@@ -7,12 +7,12 @@ It has two aliases : **arcs** (for **AR** **C**ommand **S**ign) or **cmdsign**.
 An element between square brackets (**[ ]**) is facultative  
 An element between Lesser than and greather than signs (**< >**) is mandatory
 
-* `/<command> info [ID]`  
+* ### `/<command> info [ID]`  
 _No alias_  
 requires the permission : **commandsign.admin.info**  
 After having entered this command, right-click on a Command Block to get all information about it.  
 The ID parameter can be used if you don't want to click on a Command Block and you know its ID.  
-* `/<command> create`  
+* ### `/<command> create`  
 _Aliases : make, cr or mk_  
 requires the permission : **commandsign.admin.create**  
 It opens an edition menu (See the dedicated page) where you need to right-click to select a valid block that will become a Command Block.  
