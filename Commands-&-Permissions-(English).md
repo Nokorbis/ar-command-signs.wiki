@@ -17,10 +17,15 @@ The ID parameter can be used if you don't want to click on a Command Block and y
 * _Aliases : make, cr or mk_  
 * requires the permission : **commandsign.admin.create**  
 * It opens an edition menu (See the dedicated page) where you need to right-click to select a valid block that will become a Command Block.  
+
 ### `/<command> edit [ID]`
+
 ### `/<command> delete [ID]`
+
 ### `/<command> copy [ID]`
+
 ### `/<command> help `
+
 * `/<command> list [PAGE]`
 * `/<command> near <RADIUS>`
 * `/<command> teleport <ID>`
