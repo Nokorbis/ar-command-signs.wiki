@@ -31,8 +31,15 @@ If you specify an ID, you either right-click on the matching block or sending th
 When the removal is done, you leave the delete mode.
 
 ### `/<command> copy [ID]`
+* _Aliases : cp_  
+* requires the permission : **commandsign.admin.copy**  
+* Once you sent this command, right-click on a _Command Block_ to copy its configuration. If you specified the ID you should not right-click on the _Command Block_ you want to copy.  
+When the configuration is copied, you can right-click on the Valid block to paste the configuration on it. (You must **not** create a Command Block on the valid block before the pasting)
 
-### `/<command> help `
+### `/<command> help [COMMAND]`
+* _Aliases : h or ?_  
+* requires the permission : **commandsign.admin.help**  
+* List all the commands that are available to you. If you specify a command, it only shows you information about the entered command.
 
 ### `/<command> list [PAGE]`
 
