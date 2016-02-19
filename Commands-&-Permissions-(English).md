@@ -3,7 +3,7 @@ The main command of the plugin is **commandsign**.
 It has two aliases : **arcs** (for **AR** **C**ommand **S**ign) or **cmdsign**.
 
 ## Subcommands
-> `<command>` is not a command, this is a placeholder for the command and aliases above here (_commandsign_, _cmdsign_, arcs).
+> `<command>` is not a command, this is a placeholder for the command and aliases above here (_commandsign_, _cmdsign_, arcs). So for instance, `/<command> info` means that you should enter in chat : **`/arcs info`**.
 An element between square brackets (**[ ]**) is facultative  
 An element between Lesser than and greather than signs (**< >**) are mandatory
 
