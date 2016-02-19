@@ -12,7 +12,7 @@ Ce Wiki a pour objectif de vous aider durant l'utilisation de ce plugin Minecraf
 
 # What is Command Signs ?
 
-Command Signs, as its name imply, lets you create Command Signs, but also plates and buttons. In this Wiki, I'll use "*Command Blocks*" to talk about these.
+Command Signs, as its name implies, lets you create Command Signs, but also plates and buttons. In this Wiki, I'll use "*Command Blocks*" to talk about these.
 
 **Command Blocks** are blocks that can run command when you interact with them (Click on signs or buttons, walk on plates).
 
