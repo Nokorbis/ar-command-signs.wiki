@@ -8,7 +8,7 @@ An element between square brackets (**[ ]**) is facultative
 An element between Lesser than and greather than signs (**< >**) is mandatory
 
 * `/<command> info [ID]`  
-_No alias  _
+_No alias_  
 requires the permission : **commandsign.admin.info**  
 After having entered this command, right-click on a Command Block to get all information about it.  
 The ID parameter can be used if you don't want to click on a Command Block and you know its ID.  
