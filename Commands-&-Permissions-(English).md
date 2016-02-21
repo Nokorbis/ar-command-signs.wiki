@@ -5,7 +5,7 @@ It has two aliases : **arcs** (for **AR** **C**ommand **S**ign) or **cmdsign**.
 ## Sub commands
 > `<command>` is not a command, this is a placeholder for the command and aliases above here (_commandsign_, _cmdsign_, arcs). So for instance, `/<command> create` means that you may enter in chat : **`/arcs create`**.  
 An element between square brackets (**[ ]**) is facultative  
-An element between Lesser than and greather than signs (**< >**) is mandatory
+An element between _Lesser than_ and _Greater than_ symbols (**< >**) is mandatory
 
 ### `/<command> info [ID]`  
 * _No alias_  
