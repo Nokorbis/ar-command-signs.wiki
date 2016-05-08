@@ -1,6 +1,6 @@
 Welcome to the Command Signs Wiki.
 
-It has the goal to help you through the manipulation of this Minecraft plugin. (Last checked version is the 1.8.9 but I've a good hope that it will work on 1.9 and more)
+It has the goal to help you through the manipulation of this Minecraft plugin. (Last checked version is the 1.9.2)
 
 To browse this wiki, you may look at the right of the screen to search pages that interests you.
 
