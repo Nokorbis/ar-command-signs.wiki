@@ -14,7 +14,7 @@ Some examples :
 > {NAME}  
 > {PRICE}  
 > ...  
-
-
 You cannot change them but you might remove them from the line if you want. (But this is not wise)
+## Colours
+There are many colours in the file. They are all preceded by "**&**" (this symbol is important).
 (Working on it...)
