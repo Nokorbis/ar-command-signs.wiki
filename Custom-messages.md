@@ -13,6 +13,6 @@ Some examples :
 > {POSITION}  
 > {NAME}  
 > {PRICE}  
-> ...
+> ...  
 You cannot change them but you might remove them from the line if you want. (But this is not wise)
 (Working on it...)
