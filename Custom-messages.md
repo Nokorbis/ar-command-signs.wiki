@@ -19,4 +19,4 @@ You cannot change them but you might remove them from the line if you want. (But
 
 ## Colours
 There are many colours in the file. They are all preceded by "**&**" (this symbol is important).
-(Working on it...)
+![Minecraft text formatters](http://static.planetminecraft.com/files/resource_media/screenshot/1411/pic7812_lrg.jpg)
