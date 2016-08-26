@@ -9,10 +9,10 @@ The part of the lines that are on the right of the equal (**=**) is what will be
 ## Placeholders
 There are many placeholders in the file that will be replaced by the plugin according to the context. Placeholders are between brackets (_{ }_)
 Some examples : 
-> {NUMBER}
-> {POSITION}
-> {NAME}
-> {PRICE}
+> {NUMBER}  
+> {POSITION}  
+> {NAME}  
+> {PRICE}  
 > ...
 You cannot change them but you might remove them from the line if you want. (But this is not wise)
 (Working on it...)
