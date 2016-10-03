@@ -31,7 +31,7 @@ This part of a Command Block only is available if you added the Vault plugin on 
 
 # Temporary permissions
 This is a list of permissions that a player may need to be able to use the commands on the Command Block.  
-For instance, if you want your player to do a */warp hub* (from the essentials plugin), the Command Block will need *essentials.warp* and *essentials.warps.hub* as temporary permission.
+For instance, if you want your player to do a */warp hub* (from the essentials plugin), the Command Block will need *essentials.warp* and *essentials.warps.hub* as temporary permissions.
 
 # Commands
 This is a list of commands that will be executed when a player interact with a Command Block.
