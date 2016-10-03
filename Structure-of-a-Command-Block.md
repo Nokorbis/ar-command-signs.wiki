@@ -2,7 +2,7 @@
 
 1. ID
 1. Name  
-1. The location of the block (and the type and the block)  
+1. The location of the block (and the type of the block)  
 1. Needed permissions  
 1. Costs  
 1. Timers  
@@ -30,6 +30,7 @@ This part of a Command Block only is available if you added the Vault plugin on 
 # Timers
 
 # Temporary permissions
+This is a list of permissions that a player may need to be able to use the commands on the Command Block. For instance, if you want your player to do a */warp hub* (from the essentials plugin), the Command Block will need *essentials.warp* and *essentials.warps.hub* as temporary permission.
 
 # Commands
 This is a list of commands that will be executed when a player interact with a Command Block.
