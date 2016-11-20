@@ -1,7 +1,7 @@
 # Updates warning
 
 ## From _1.4.x_ and above to _1.5.3_
-In the 1.6.0 version, I changed the name of the plugins to be CommandSign**s** instead of CommandSign (I added a "_S_").  
+In the 1.5.3 version, I changed the name of the plugins to be CommandSign**s** instead of CommandSign (I added a "_S_").  
 It means the folder in which the data is stored will have a different name. Before starting your server, rename the /_plugins/CommandSign_ folder to **/plugins/CommandSigns**.  
 If you have started your server before renaming. Just stop it and copy/paste the data from the old folder (without the ending S) into the new folder (with the ending S)  
 
