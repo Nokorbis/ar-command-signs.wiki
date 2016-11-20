@@ -12,5 +12,5 @@ If you have started your server before renaming. Just stop it and copy/paste the
 
 In the version "1.4.0", I changed the way Command Blocks were saved in files.  
 I added a small converter in this version to transform the old version files into the new version.  
-If you were using the plugin before the version 1.4.0, save your data files in case there would be an issue during the conversion an place the 1.4.0 plugin into the plugins folder. Start your server and let it run the conversion of your files.  
+If you were using the plugin before the version 1.4.0, save your data files in case there would be an issue during the conversion and place the 1.4.0 plugin into the plugins folder. Start your server and let it run the conversion of your files.  
 **/!\ I deleted the converter in the 1.5.0 version of the plugins, so use the 1.4.0 if you need to convert your data files !**
