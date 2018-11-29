@@ -1,4 +1,4 @@
-**The base skeleton of a Command Block is the following :  **
+**The base skeleton of a Command Block is the following :**
 
 1. ID
 1. Name  
