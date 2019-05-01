@@ -6,7 +6,7 @@ You can find the converter there: https://github.com/Nokorbis/ar-command-signs/r
 
 To update your files, do the following: 
 1. Download the Updater from the link above
-1. For safety, save your /plugins/CommandSigns/ somewhere in case you'd an issue with the new version
+1. For safety, **save your /plugins/CommandSigns/** somewhere in case you'd an issue with the new version (The updater makes a copy of the edited files but caution is never useless)
 
 ***
 
