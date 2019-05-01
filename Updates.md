@@ -1,9 +1,11 @@
 # Updates warning
 ## **From _1.6.x_ to _2.0.0_**
-The data structure of the files is completely different between 1.6.x and 2.0.0. Thus, files are not compatible between those versions.
-I created a converter that will replace old files by the new file structure.
-You can find the converter there : https://github.com/Nokorbis/ar-command-signs/releases/tag/Updater-2.0
+The data structure of the files is completely different between 1.6.x and 2.0.0. Thus, files are not compatible between those versions.  
+I created a converter that will replace old files by the new file structure.  
+You can find the converter there: https://github.com/Nokorbis/ar-command-signs/releases/tag/Updater-2.0  
 
+To update your files, do the following: 
+1. Download the Updater from the link above
 
 ***
 
