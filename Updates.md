@@ -6,7 +6,13 @@ You can find the converter there: https://github.com/Nokorbis/ar-command-signs/r
 
 To update your files, do the following: 
 1. Download the Updater from the link above
-1. For safety, **save your /plugins/CommandSigns/** folder somewhere in case you'd have an issue with the new version (The updater makes a copy of the edited files but caution is never useless)
+1. Make sure your minecraft server is shutdown
+1. For safety, **save your /plugins/CommandSigns/** folder somewhere in case you'd have an issue with the new version (The Updater makes a copy of the edited files but caution is never useless)
+1. Place the Updater at the root of your minecraft server folder (not in the plugins)
+1. run the console command: `java -jar CommandSignsDataUpdater.jar`
+1. (Optional) Delete the Updater from your minecraft server folfer
+
+(Don't forget to put the new plugin version in your **/plugins/** folder)
 
 ***
 
