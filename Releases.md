@@ -1,5 +1,5 @@
 # Supporting Minecraft 1.14
-None yet
+* Command Signs v2.1.0 (to be coming soon)
 # Supporting Minecraft 1.13
 * Command Signs v2.0.0 (to be coming soon)
 * [Command Signs v1.6.8](https://www.spigotmc.org/resources/command-signs.10512/download?version=246456)
