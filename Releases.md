@@ -2,7 +2,7 @@
 * Command Signs v2.1.0 (to be coming soon)  
 Please, read the [warning about updates](https://github.com/Nokorbis/ar-command-signs/wiki/Updates) before updating to this version
 # Supporting Minecraft 1.13
-* Command Signs v2.0.0 (to be coming soon)  
+* [Command Signs v2.0.0 **BETA**](https://github.com/Nokorbis/ar-command-signs/releases/download/v2.0.0/Spigot-CommandSigns.jar)  
 Please, read the [warning about updates](https://github.com/Nokorbis/ar-command-signs/wiki/Updates) before updating to this version
 * [Command Signs v1.6.8](https://www.spigotmc.org/resources/command-signs.10512/download?version=246456)
 # Supporting Minecraft 1.12
