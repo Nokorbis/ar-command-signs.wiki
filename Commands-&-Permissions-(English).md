@@ -1,6 +1,6 @@
 # Commands
 The main command of the plugin is **commandsign**.  
-It has two aliases : **arcs** (for **AR** **C**ommand **S**ign) or **cmdsign**.
+It has some aliases : **arcs** (for **AR** **C**ommand **S**ign), **ncs**, **ahcs** or **cmdsign**.
 
 ## Sub commands
 > `<command>` is not a command, this is a placeholder for the command and aliases above here (_commandsign_, _cmdsign_, arcs). So for instance, `/<command> create` means that you may enter in chat : **`/arcs create`**.  
