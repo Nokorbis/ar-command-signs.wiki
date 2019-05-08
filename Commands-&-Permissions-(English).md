@@ -9,14 +9,14 @@ An element between _Lesser than_ and _Greater than_ symbols (**< >**) is mandato
 
 ### `/<command> info [ID]`  
 * _No alias_  
-* requires the permission : **commandsign.admin.info**  
+* requires the permission: **commandsign.admin.info**  
 * After having entered this command, right-click on a Command Block to get all information about it.  
 The ID parameter can be used if you don't want to click on a Command Block and you know its ID. 
 * Available to OPs by default
  
 ### `/<command> create`  
-* _Aliases : make, cr or mk_  
-* requires the permission : **commandsign.admin.create**  
+* _Aliases: make, cr or mk_  
+* requires the permission: **commandsign.admin.create**  
 * It opens an edition menu (See the dedicated page) where you need to right-click to select a valid block that will become a Command Block.  
 * Available to OPs by default
 
@@ -27,57 +27,69 @@ The ID parameter can be used if you don't want to click on a Command Block and y
 * Available to OPs by default
 
 ### `/<command> delete [ID]`
-* _Aliases : remove, del or rm_  
-* requires the permission : **commandsign.admin.delete**  
+* _Aliases: remove, del or rm_  
+* requires the permission: **commandsign.admin.delete**  
 * Sending this command makes you enter in a delete mode. Click on a Command Block to select and once more to confirm the removal of the CommandBlock.  
 If you specify an ID, you either right-click on the matching block or sending the same command again to confirm the removal.  
 When the removal is done, you leave the delete mode.
 * Available to OPs by default
 
 ### `/<command> copy [ID]`
-* _Aliases : cp_  
-* requires the permission : **commandsign.admin.copy**  
+* _Aliases: cp_  
+* requires the permission: **commandsign.admin.copy**  
 * Once you sent this command, right-click on a _Command Block_ to copy its configuration. If you specified the ID you should not right-click on the _Command Block_ you want to copy.  
 When the configuration is copied, you can right-click on the Valid block to paste the configuration on it. (You must **not** create a Command Block on the valid block before the pasting)
 * Available to OPs by default
 
 ### `/<command> help [COMMAND]`
-* _Aliases : h or ?_  
-* requires the permission : **commandsign.admin.help**  
+* _Aliases: h or ?_  
+* requires the permission: **commandsign.admin.help**  
 * List all the commands that are available to you. If you specify a command, it only shows you information about the entered command.
 * Available to players by default
 
 ### `/<command> list [PAGE]`
-* _Aliases : l_  
+* _Aliases: l_  
 * requires the permission : **commandsign.admin.list**  
 * List the Command Blocks in the given page. If no page is specified, it shows the first page.  
-Information are shown in the following format : LOCATION --- NAME --- ID
+Information are shown in the following format: LOCATION --- NAME --- ID
 * Available to OPs by default
 
 ### `/<command> near <RADIUS>`
 * _No alias_  
-* requires the permission : **commandsign.admin.near**  
+* requires the permission: **commandsign.admin.near**  
 * Show a brief piece of information about Command Block that are within the given radius.  
-Information are shown in the following format : NAME[ID] at LOCATION
+Information are shown in the following format: NAME[ID] at LOCATION
 * Available to OPs by default
 
 ### `/<command> teleport <ID>`
-* _Aliases : tp_  
-* requires the permission : **commandsign.admin.teleport**  
+* _Aliases: tp_  
+* requires the permission: **commandsign.admin.teleport**  
 * The player that sent the command gets teleported to the Command Block.
 * Available to OPs by default
 
 ### `/<command> purge`
 * _No alias_  
-* requires the permission : **commandsign.admin.purge**  
+* requires the permission: **commandsign.admin.purge**  
 * Delete all Command Blocks that are invalids. (At a wrong location with a wrong block type)
 * Available to OPs by default
 
 ### `/<command> version`
-* _Aliases : v_  
-* requires the permission : **commandsign.admin.version**  
+* _Aliases: v_  
+* requires the permission: **commandsign.admin.version**  
 * Shows information about the plugin.
 * Available to players by default
+
+### `/<command> reload`
+* _Aliases: load or unload_
+* requires the permission: **commandsign.admin.reload**
+* Unload all the command signs configurations which will be reloaded the next time they are used.
+* Available to OPs by default
+
+### `/<command> debug`
+* _Aliases: dbg_
+* requires the permission: **commandsign.admin.debug**
+* Show information to help debugging some situations. Useless unless you know what it means.
+* Available to OPs by default
 
 # Other permissions
 * **commandsign.costs.bypass**  
