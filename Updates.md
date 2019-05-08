@@ -16,6 +16,7 @@ To update your files, do the following:
 
 ***
 
+# Old versions
 
 ## From _1.4.x_ and above to _1.5.3_
 In the 1.5.3 version, I changed the name of the plugins to be CommandSign**s** instead of CommandSign (I added a "_S_").  
@@ -26,8 +27,6 @@ If you have set your own messages for the plugin, you may delete your "messages.
 
 
 ***
-
-# Old versions
 ## From _1.x.x_ to _1.4.0 +_
 
 In the version "1.4.0", I changed the way Command Blocks were saved in files.  
