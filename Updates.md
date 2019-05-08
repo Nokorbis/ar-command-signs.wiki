@@ -1,4 +1,4 @@
-# Updates warning
+# Warning: How to migrate
 ## **From _1.6.x_ to _2.x.x_**
 The data structure of the files is completely different between 1.6.x and 2.0.0. Thus, files are not compatible between those versions.  
 I created a converter that will replace old files by the new file structure.  
