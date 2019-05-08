@@ -1,5 +1,10 @@
 # Signs
 * Oak signs
+* Acacia signs (since 2.1.0)
+* Birch signs (since 2.1.0)
+* Jungle signs (since 2.1.0)
+* Spruce signs (since 2.1.0)
+* Dark oak signs (since 2.1.0)
 
 # Buttons
 * Acacia buttons
