@@ -2,7 +2,7 @@
 
 1. ID
 1. Name  
-1. The location of the block (and the type of the block)  
+1. The block 
 1. Requirements
 1. Costs  
 1. Timers  
