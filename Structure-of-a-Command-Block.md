@@ -15,7 +15,8 @@ This is a unique identifier (a positive number). Only one Command Block can have
 The name of the Command Block. Only used for listing purposes. It should help you to recognize a Command Block from another one. This attribute is optional but it is highly advised to fill it.
 
 # The Block  
-The Block where the Command Block is. It is set to where you put it when you created the Command Block at start. The display shows you the type of the block and its location [#X:Z(Y)]
+The Block where the Command Block is. It is set to where you put it when you created the Command Block at start. The display shows you the type of the block and its location [#X:Z(Y)]  
+See [Supported blocks](https://github.com/Nokorbis/ar-command-signs/wiki/Supported-Blocks)
 
 # Requirements
 ### Required permissions
