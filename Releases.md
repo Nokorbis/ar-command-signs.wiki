@@ -1,5 +1,5 @@
 # Supporting Minecraft 1.14
-* [Command Signs v2.1.0 **BETA**](https://github.com/Nokorbis/ar-command-signs/releases/download/2.1.0(BETA)/Spigot-CommandSigns.jar)  
+* [Command Signs v2.1.0](https://www.spigotmc.org/resources/command-signs.10512/download?version=275822)  
 Please, read the [warning about updates](https://github.com/Nokorbis/ar-command-signs/wiki/Updates) before updating to this version
 # Supporting Minecraft 1.13
 * [Command Signs v2.0.0](https://www.spigotmc.org/resources/command-signs.10512/download?version=272593)  
