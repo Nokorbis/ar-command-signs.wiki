@@ -23,7 +23,7 @@ See [Supported blocks](https://github.com/Nokorbis/ar-command-signs/wiki/Support
 A list of permissions that a player requires to be allowed to use the Command Block.
 
 ### Cooldowns
-Time that players have to wait between each usage of the Command Block. (Time can be per player and/or for the whole server)
+Time that players have to wait between each usage of the Command Block. (Time can be per player and/or for the whole server)  
 Oneshot : You can also define that a Command Block can only be used once.
 
 # Costs
@@ -33,7 +33,7 @@ Costs that a player needs to pay to use the Command Block
 This part of a Command Block only is available if you added the Vault plugin on your server. It allows you to set an amount of money that the players will have to pay to be allowed to use the Command Block
 
 # Timers
-A time that the player will have to wait before the Command Block is executed. You can also define that the timer should be reset on cancelled when the player moves.
+A time that the player will have to wait before the Command Block is executed. You can also define that the timer should be reset or cancelled when the player moves.
 
 # Executions
 ### Commands
