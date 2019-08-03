@@ -9,7 +9,7 @@ You can add a delay _between _commands by adding another "command" between the t
 
 ### Example:  
 `~Hello there!`  
-`1  
+`\`1`  
 `General Kenobi`  
 ![Delay command](https://raw.githubusercontent.com/Nokorbis/ar-command-signs/master/documentation/images/others/delay_command.gif)
 
