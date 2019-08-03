@@ -1,12 +1,12 @@
 # Direct message
-You can send a raw message directly to the player who clicked the command by prefixing the message with **~**.
-Example : 
+You can send a raw message directly to the player who clicked the command by prefixing the message with **~**.  
+### Example:   
 `~Hello there!`
 
 # Delay
 You can add a delay _between _commands by adding another "command" between the two composed with the number of seconds prefix by **`**  
 
-Example:  
+### Example:  
 `~Hello there!`  
 ``2`  
 `General Kenobi`  
