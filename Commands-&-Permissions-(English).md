@@ -34,6 +34,11 @@ If you specify an ID, you either right-click on the matching block or sending th
 When the removal is done, you leave the delete mode.
 * Available to OPs by default
 
+### `/<command> set <ID> <data_key> [add/edit/remove] [index] <value>
+* requires the permission: **commandsign.admin.set**  
+* Available to OPs by default  
+* Change the value of a setting of the command block specified by ID
+
 ### `/<command> copy [ID]`
 * _Aliases: cp_  
 * requires the permission: **commandsign.admin.copy**  
