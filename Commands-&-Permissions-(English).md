@@ -1,6 +1,6 @@
 # Commands
 The main command of the plugin is **commandsign**.  
-It has some aliases : **arcs** (for **AR** **C**ommand **S**ign), **ncs**, **ahcs** or **cmdsign**.
+It has some aliases : **arcs** (for **AR** **C**ommand **S**ign), **ncs**, **ahcs**, **cmds** or **cmdsign**.
 
 ## Sub commands
 > `<command>` is not a command, this is a placeholder for the command and aliases above here (_commandsign_, _cmdsign_, arcs). So for instance, `/<command> create` means that you may enter in chat : **`/arcs create`**.  
@@ -49,10 +49,12 @@ Possible keys:
 7. **core.timer.reset** <yes/no>
 8. **core.timer.cancel** <yes/no>
 9. **ncs.confirmation** <yes/no>
+10. **ncs.required_permissions <add/edit/remove> [index] [permission]
 10. **ncs.global_cooldown** <cooldown>
 11. **ncs.player_cooldown** <cooldown>
 12. **ncs.global_once** <yes/no>
 13. **ncs.player_once** <yes/no>
+15. **ncs.economy** <price>
 
 ### `/<command> copy [ID]`
 * _Aliases: cp_  
