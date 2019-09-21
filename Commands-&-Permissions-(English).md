@@ -45,16 +45,16 @@ Possible keys:
 3. **core.activation_mode** <ACTIVATED/DEACTIVATED/BOTH> _(only useful for levers)_
 4. **core.commands** <add/edit/remove> [index] [command]
 5. **core.temporary_permissions** <add/edit/remove> [index] [command]
-6. **core.timer.duration** <duration>
+6. **core.timer.duration** <\duration>
 7. **core.timer.reset** <yes/no>
 8. **core.timer.cancel** <yes/no>
 9. **ncs.confirmation** <yes/no>
-10. **ncs.required_permissions <add/edit/remove> [index] [permission]
-10. **ncs.global_cooldown** <cooldown>
-11. **ncs.player_cooldown** <cooldown>
-12. **ncs.global_once** <yes/no>
-13. **ncs.player_once** <yes/no>
-15. **ncs.economy** <price>
+10. **ncs.required_permissions** <add/edit/remove> [index] [permission]
+11. **ncs.global_cooldown** <\cooldown>
+12. **ncs.player_cooldown** <\cooldown>
+13. **ncs.global_once** <yes/no>
+14. **ncs.player_once** <yes/no>
+15. **ncs.economy** <\price>
 
 ### `/<command> copy [ID]`
 * _Aliases: cp_  
