@@ -38,10 +38,21 @@ When the removal is done, you leave the delete mode.
 * requires the permission: **commandsign.admin.set**  
 * Available to OPs by default  
 * Change the value of a setting of the command block specified by ID.  
-Possible keys:
-- **core.name** <new_name>
-- **core.disabled** <yes/no>
-- **core.activation_mode** <ACTIVATED/DEACTIVATED/BOTH> _(only useful for levers)_
+
+Possible keys:  
+1. **core.name** <new_name>
+2. **core.disabled** <yes/no>
+3. **core.activation_mode** <ACTIVATED/DEACTIVATED/BOTH> _(only useful for levers)_
+4. **core.commands** <add/edit/remove> [index] [command]
+5. **core.temporary_permissions** <add/edit/remove> [index] [command]
+6. **core.timer.duration** <duration>
+7. **core.timer.reset** <yes/no>
+8. **core.timer.cancel** <yes/no>
+9. **ncs.confirmation** <yes/no>
+10. **ncs.global_cooldown** <cooldown>
+11. **ncs.player_cooldown** <cooldown>
+12. **ncs.global_once** <yes/no>
+13. **ncs.player_once** <yes/no>
 
 ### `/<command> copy [ID]`
 * _Aliases: cp_  
