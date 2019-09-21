@@ -37,7 +37,11 @@ When the removal is done, you leave the delete mode.
 ### `/<command> set <ID> <data_key> [add/edit/remove] [index] <value>`
 * requires the permission: **commandsign.admin.set**  
 * Available to OPs by default  
-* Change the value of a setting of the command block specified by ID
+* Change the value of a setting of the command block specified by ID.  
+Possible keys:
+- **core.name** <new_name>
+- **core.disabled** <yes/no>
+- **core.activation_mode** <ACTIVATED/DEACTIVATED/BOTH> _(only useful for levers)_
 
 ### `/<command> copy [ID]`
 * _Aliases: cp_  
