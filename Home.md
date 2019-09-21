@@ -1,6 +1,6 @@
 Welcome to the Command Signs Wiki.
 
-It has the goal to help you through the manipulation of this Minecraft plugin. (Last checked version is the 1.13.2)
+It has the goal to help you through the manipulation of this Minecraft plugin. (Last checked version is the 1.14.4)
 
 To browse this wiki, you may look at the right of the screen to search pages that interests you.
 
@@ -8,7 +8,7 @@ To browse this wiki, you may look at the right of the screen to search pages tha
 
 Bienvenue sur le Wiki de Command Signs.
 
-Ce Wiki a pour objectif de vous aider durant l'utilisation de ce plugin Minecraft. (La dernière version vérifiée est la 1.13.2)
+Ce Wiki a pour objectif de vous aider durant l'utilisation de ce plugin Minecraft. (La dernière version vérifiée est la 1.14.4)
 
 Pour parcourir ce wiki, vous devez regarder les pages sur la droite pour trouver celle(s) qui vous intéresse(nt)
 
