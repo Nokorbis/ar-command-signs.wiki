@@ -60,5 +60,7 @@ To do this :
 * Replace the prefixed **/** by **^** to run as OP.  
 Example : _^kill %player%_  (this will be resulted by a suicide...)
 * Replace the prefixed **/** by **#** to run as the server.  
-Example : _#op %player%_
+Example : _#op %player%_  
+
+Note however that I **discourage** the use of the op prefix. 
 
