@@ -23,7 +23,7 @@ See [Supported blocks](https://github.com/Nokorbis/ar-command-signs/wiki/Support
 A list of permissions that a player requires to be allowed to use the Command Block.
 
 ### Cooldowns
-Time that players have to wait between each usage of the Command Block. (Time can be per player and/or for the whole server)  
+Time (in seconds) that players have to wait between each usage of the Command Block. (Time can be per player and/or for the whole server)  
 Oneshot : You can also define that a Command Block can only be used once.
 
 # Costs
